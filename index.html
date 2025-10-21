@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./mean.css">
+    <title>X-O O'yini</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>X-O O'YINI</h1>
+
+        <div class="game-info" id="gameInfo">
+            O'yinchi X boshlaydi
+        </div>
+
+        <div class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </div>
+
+        <button class="reset-btn" id="resetBtn">Yangi O'yin</button>
+
+        <div class="scores">
+            <div class="score player-x">
+                <div>O'yinchi X</div>
+                <div id="scoreX">0</div>
+            </div>
+            <div class="score player-o">
+                <div>O'yinchi O</div>
+                <div id="scoreO">0</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/mean.js"></script>
+</body>
+
+</html>
